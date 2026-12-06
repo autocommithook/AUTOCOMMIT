@@ -32,13 +32,13 @@ Only the current state.
 | --- | --- |
 | Status | BUILDING |
 | Build | #000047 |
-| Tape | 37 / 256 instructions |
-| Tape hash | `0xbb1c3ec19a9a77c161515cc94aa2b45ad3fd2fa3b0356afd746c0118e8a415fc` |
-| Authors in this build | [20](live/authors.json) |
+| Tape | 38 / 256 instructions |
+| Tape hash | `0x76057042162333c1f724eb1ed2fb43190034e7b0b581c5a54bb77c32e893bd7d` |
+| Authors in this build | [21](live/authors.json) |
 | Sealed builds | [46](builds/) |
-| Finalized through | [26565718](https://etherscan.io/block/26565718) |
+| Finalized through | [26567570](https://etherscan.io/block/26567570) |
 | Contract | [0xec48D60D9078edEa7F37B6Bd309d9F8e2fdf60Cc](https://etherscan.io/address/0xec48D60D9078edEa7F37B6Bd309d9F8e2fdf60Cc) |
-| Last machine transaction | [0x1770c493…](https://etherscan.io/tx/0x1770c493596175825af0dfdff8519ed1779d46734327076605055353feaacfc4) |
+| Last machine transaction | [0x0c025931…](https://etherscan.io/tx/0x0c02593199d932729b50b8c78d07bb33c203dd1a09fcb473ae9732e6ab495454) |
 
 ```asm
 COPY
@@ -78,6 +78,7 @@ PUSH
 OPEN
 LINK
 RETURN
+ADD
 ```
 
 [Tape](live/tape.asm) · [State](live/state.json) · [Trace](live/trace.json) · [Authors](live/authors.json)

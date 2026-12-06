@@ -1787,5 +1787,26 @@
     "opcode": "RETURN",
     "index": 36,
     "tapeHash": "0xbb1c3ec19a9a77c161515cc94aa2b45ad3fd2fa3b0356afd746c0118e8a415fc"
+  },
+  {
+    "block": 26567340,
+    "tx": "0x0c02593199d932729b50b8c78d07bb33c203dd1a09fcb473ae9732e6ab495454",
+    "transactionIndex": 42,
+    "logIndex": 309,
+    "type": "AUTHOR",
+    "buildId": 47,
+    "author": "0xb4ef300b1139d1dc313b29d2f19970b10a63bfc8",
+    "authorCount": 21
+  },
+  {
+    "block": 26567340,
+    "tx": "0x0c02593199d932729b50b8c78d07bb33c203dd1a09fcb473ae9732e6ab495454",
+    "transactionIndex": 42,
+    "logIndex": 310,
+    "type": "WRITE",
+    "trader": "0xb4ef300b1139d1dc313b29d2f19970b10a63bfc8",
+    "opcode": "ADD",
+    "index": 37,
+    "tapeHash": "0x76057042162333c1f724eb1ed2fb43190034e7b0b581c5a54bb77c32e893bd7d"
   }
 ]
