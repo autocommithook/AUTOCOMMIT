@@ -36,7 +36,7 @@ Only the current state.
 | Tape hash | `0x76057042162333c1f724eb1ed2fb43190034e7b0b581c5a54bb77c32e893bd7d` |
 | Authors in this build | [21](live/authors.json) |
 | Sealed builds | [46](builds/) |
-| Finalized through | [26567570](https://etherscan.io/block/26567570) |
+| Finalized through | [26569901](https://etherscan.io/block/26569901) |
 | Contract | [0xec48D60D9078edEa7F37B6Bd309d9F8e2fdf60Cc](https://etherscan.io/address/0xec48D60D9078edEa7F37B6Bd309d9F8e2fdf60Cc) |
 | Last machine transaction | [0x0c025931…](https://etherscan.io/tx/0x0c02593199d932729b50b8c78d07bb33c203dd1a09fcb473ae9732e6ab495454) |
 
