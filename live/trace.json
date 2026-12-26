@@ -1808,5 +1808,17 @@
     "opcode": "ADD",
     "index": 37,
     "tapeHash": "0x76057042162333c1f724eb1ed2fb43190034e7b0b581c5a54bb77c32e893bd7d"
+  },
+  {
+    "block": 26710755,
+    "tx": "0x2659f45555a6ea36c8a1312b8b0e9820578f2e250bc8f2381d4ba609ee52f25f",
+    "transactionIndex": 18,
+    "logIndex": 17,
+    "type": "EDIT",
+    "trader": "0x4313c378cc91ea583c91387b9216e2c03096b27f",
+    "edit": "MOVE",
+    "opcode": "ADD",
+    "index": 37,
+    "tapeHash": "0x18b5edff8b70c68f0dbc01070757a3594884ec38ef6893ffacd132e6331d396b"
   }
 ]
